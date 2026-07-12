@@ -20,13 +20,9 @@ npx playwright install chromium
 
 | Command                | Purpose                                                   |
 |-------------------------|------------------------------------------------------------|
-| `npm test`              | Run all tests headlessly (fast, default for pre-commit/MR) |
-| `npm run test:headed`   | Run with a visible browser window                          |
-| `npm run test:ui`       | Open Playwright's interactive UI mode                       |
-| `npm run test:login`    | Run only the login/logout scenario                          |
-| `npm run test:single`   | Run only the single-item checkout scenario                  |
-| `npm run test:multi`    | Run only the multi-item checkout scenario                   |
-| `npm run report`        | Open the last HTML report                                   |
+| `npx playwright test`            | Run all tests headlessly (fast, default for pre-commit/MR) |
+| `npx playwright test --headed`   | Run with a visible browser window                          |
+| `npx playwright test --ui`       | Open Playwright's interactive UI mode                       |
 
 Runs headless by default. Use `npm run test:headed` to watch it in a browser.
 
